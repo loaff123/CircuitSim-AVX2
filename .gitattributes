@@ -1,0 +1,5 @@
+* text=auto eol=lf
+/solution.cpp -text
+/数据/** -text
+/原题许可.txt -text
+/results/* -text

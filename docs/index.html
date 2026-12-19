@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CircuitSim · 数字电路仿真</title>
+<link rel="icon" href="./mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+<script defer src="./measurements.js"></script>
+<script defer src="./app.js"></script>
+</head>
+<body>
+<header><nav class="wrap">
+<a href="#lab" class="brand"><img src="./mark.svg" alt="" width="34" height="34">CircuitSim</a>
+<a href="#lab" data-zh="时序演示">Simulation</a>
+<a href="#bench" data-zh="性能实测">Benchmarks</a>
+<span class="space"></span>
+<button id="language" type="button">中文</button>
+<a class="git" href="https://github.com/loaff123/CircuitSim-AVX2">GitHub ↗</a>
+</nav></header>
+<main class="wrap">
+<section id="lab">
+<div class="heading">
+<div><h1 data-zh="逐周期仿真">Cycle by cycle</h1>
+<p data-zh="两个触发器、一个异或门和一个多路选择器。先采样输出，时钟沿到来时同步更新 A 和 B。">Two flip-flops, an XOR gate and a multiplexer. Sample the outputs before A and B update together.</p></div>
+<div class="controls">
+<button id="reset" aria-label="Reset" title="Reset"><svg viewBox="0 0 24 24"><path d="M3 5v6h6M4 10a8 8 0 1 1 1 7"/></svg></button>
+<button id="prev" aria-label="Previous" title="Previous"><svg viewBox="0 0 24 24"><path d="M6 5v14M18 5 9 12l9 7Z"/></svg></button>
+<button id="play" class="play"><span id="symbol">▶</span><span id="playText">Play</span></button>
+<button id="next"><span data-zh="下一周期">Step</span><svg viewBox="0 0 24 24"><path d="M18 5v14M6 5l9 7-9 7Z"/></svg></button>
+</div>
+</div>
+<div class="instrument">
+<div class="schematic">
+<div class="bar"><strong><i></i><span data-zh="反馈电路">Feedback circuit</span></strong><span class="legend"><b></b>1 &nbsp; <b></b>0</span></div>
+<svg viewBox="0 0 760 340" id="circuit" role="img" aria-label="p = A XOR x, q = s ? p : B, D(A) = q, D(B) = A">
+<g class="lines" fill="none">
+<path data-line="x" d="M103 83H155V99H221"/>
+<path data-line="A" d="M103 165H182V139H221 M140 165V215q-13 9 0 18V296H631"/>
+<path data-line="B" d="M103 224H448"/>
+<path data-line="s" d="M397 35H487V95"/>
+<path data-line="p" d="M288 119H448"/>
+<path data-line="q" d="M526 171H631"/>
+<circle data-dot="A" cx="140" cy="165" r="5"/>
+</g>
+<g class="component">
+<path d="M203 77Q237 119 203 161Q265 162 292 119Q265 76 203 77Z"/>
+<path fill="none" d="M192 77Q225 119 192 161"/>
+<path d="M448 80L526 109V233L448 262Z"/>
+</g>
+<g class="stencil">
+<text x="250" y="126">XOR</text>
+<text x="489" y="177">MUX</text>
+<text x="463" y="126" class="pin">1</text><text x="463" y="231" class="pin">0</text>
+<path id="route" d="M475 119H503V148" fill="none" stroke-width="3"/>
+<text x="249" y="197" class="note">p = A ⊕ x</text>
+<text x="488" y="64" dx="34" class="note">SEL</text>
+<text x="672" y="122" class="note" data-zh="下一状态">Next state</text>
+</g>
+<g id="nodes"></g>
+</svg>
+<div class="foot"><span>SplitMix64 &nbsp;·&nbsp; seed 215</span><span id="random"></span></div>
+</div>
+<aside aria-live="polite">
+<div class="counter"><span data-zh="时钟周期">Clock cycle</span><strong id="tick"></strong></div>
+<div id="signals"></div>
+<div class="digest"><small data-zh="累计摘要 H">Running digest H</small><code id="digest"></code></div>
+</aside>
+</div>
+<div class="scope">
+<div class="bar"><strong data-zh="时序波形">Timing diagram</strong><span data-zh="点击任意一列跳转到该周期">Select a column to inspect a cycle</span></div>
+<div class="plot"><div class="labels"></div><div id="waves"></div></div>
+<p id="explain"></p>
+</div>
+</section>
+<section id="bench">
+<div class="heading"><div><h2 data-zh="九组性能实测">Nine circuit benchmarks</h2>
+<p data-zh="图表来自本机原生 C++ 仿真。上方的小电路仅演示时序，两者使用相同的采样规则。">These timings come from native C++ runs. The small circuit above illustrates the same sampling rules.</p></div>
+<a class="source" href="https://github.com/loaff123/CircuitSim-AVX2/blob/main/results/full.json" data-zh="原始记录 ↗">Raw data ↗</a></div>
+<div class="results">
+<div class="tools"><div id="filters"></div><span class="keys"><i></i><span data-zh="基线">Baseline</span><i></i><span data-zh="优化版">Optimized</span></span></div>
+<div class="scroll"><table><thead><tr>
+<th data-zh="电路">Circuit</th><th data-zh="中位耗时 · 毫秒">Median time · ms</th><th data-zh="基线三轮 · 毫秒">Baseline runs · ms</th><th data-zh="优化版三轮 · 毫秒">Optimized runs · ms</th><th data-zh="加速比">Speedup</th><th data-zh="输出">Output</th>
+</tr></thead><tbody></tbody></table></div>
+<div class="specs">Ryzen 5 5600GT &nbsp; / &nbsp; Windows 11 &nbsp; / &nbsp; G++ 16.1.0 &nbsp; / &nbsp; OpenMP 12 &nbsp; / &nbsp; AVX2</div>
+</div>
+<p class="caption" data-zh="每组含 50 万个门、8,192 个触发器、4,096 组激励，每组跑 512 周期。双方交错三轮，计入预处理。加速比为基线中位数除以优化版中位数。每次均核对所有摘要。未运行隐藏测试。">Each circuit has 500,000 gates and 8,192 flip-flops. Each run covers 4,096 stimuli × 512 cycles. Three interleaved pairs include preprocessing. Speedup is baseline median divided by optimized median. All digests were checked on every run. Hidden tests were unavailable.</p>
+</section>
+</main>
+<footer class="wrap"><span>CircuitSim / AVX2</span><a href="https://github.com/loaff123/CircuitSim-AVX2#reproduce" data-zh="构建与复现 ↗">Build and reproduce ↗</a></footer>
+</body></html>

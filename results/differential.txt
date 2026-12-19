@@ -1,0 +1,5 @@
+PASS feedback.csv (16 cycles)
+default
+PASS circuits=217 final_calls=651 threads=1,3,12 prefix_calls=12552 signal_bits=757116 failures=0
+portable
+PASS circuits=217 final_calls=651 threads=1,3,12 prefix_calls=12552 signal_bits=757116 failures=0

@@ -1,0 +1,103 @@
+{
+  "sha256": "997f74de4fde9fee98aa393c68766a2e78140b6cfb0288d586b68d7a577a6e2f",
+  "flags": [
+    "-O2",
+    "-std=c++20",
+    "-march=native",
+    "-fopenmp"
+  ],
+  "threads": 12,
+  "units": "ms",
+  "rows": [
+    {
+      "id": 1,
+      "order": [
+        "candidate"
+      ],
+      "candidate": [
+        1884.008
+      ],
+      "pass": true
+    },
+    {
+      "id": 2,
+      "order": [
+        "candidate"
+      ],
+      "candidate": [
+        410.676
+      ],
+      "pass": true
+    },
+    {
+      "id": 3,
+      "order": [
+        "candidate"
+      ],
+      "candidate": [
+        2127.101
+      ],
+      "pass": true
+    },
+    {
+      "id": 4,
+      "order": [
+        "candidate"
+      ],
+      "candidate": [
+        2077.245
+      ],
+      "pass": true
+    },
+    {
+      "id": 5,
+      "order": [
+        "candidate"
+      ],
+      "candidate": [
+        2521.608
+      ],
+      "pass": true
+    },
+    {
+      "id": 6,
+      "order": [
+        "candidate"
+      ],
+      "candidate": [
+        2221.124
+      ],
+      "pass": true
+    },
+    {
+      "id": 7,
+      "order": [
+        "candidate"
+      ],
+      "candidate": [
+        2649.981
+      ],
+      "pass": true
+    },
+    {
+      "id": 8,
+      "order": [
+        "candidate"
+      ],
+      "candidate": [
+        2461.928
+      ],
+      "pass": true
+    },
+    {
+      "id": 9,
+      "order": [
+        "candidate"
+      ],
+      "candidate": [
+        2553.824
+      ],
+      "pass": true
+    }
+  ]
+}

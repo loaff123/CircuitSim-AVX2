@@ -1,0 +1,87 @@
+{
+  "threads": 12,
+  "formal": false,
+  "flags": [
+    "-O2",
+    "-std=c++20",
+    "-march=native",
+    "-fopenmp"
+  ],
+  "baseline_sha256": "82715b04f732e8fdc2c4a37631c7f3ff924e5ecba4fe12966a867e424381a0af",
+  "baseline_only": true,
+  "full": false,
+  "rows": [
+    {
+      "id": 1,
+      "reference": [
+        4198.823
+      ],
+      "candidate": [],
+      "pass": true
+    },
+    {
+      "id": 2,
+      "reference": [
+        4310.917
+      ],
+      "candidate": [],
+      "pass": true
+    },
+    {
+      "id": 3,
+      "reference": [
+        4200.271
+      ],
+      "candidate": [],
+      "pass": true
+    },
+    {
+      "id": 4,
+      "reference": [
+        4285.175
+      ],
+      "candidate": [],
+      "pass": true
+    },
+    {
+      "id": 5,
+      "reference": [
+        4398.148
+      ],
+      "candidate": [],
+      "pass": true
+    },
+    {
+      "id": 6,
+      "reference": [
+        4298.19
+      ],
+      "candidate": [],
+      "pass": true
+    },
+    {
+      "id": 7,
+      "reference": [
+        3901.274
+      ],
+      "candidate": [],
+      "pass": true
+    },
+    {
+      "id": 8,
+      "reference": [
+        4100.356
+      ],
+      "candidate": [],
+      "pass": true
+    },
+    {
+      "id": 9,
+      "reference": [
+        3823.956
+      ],
+      "candidate": [],
+      "pass": true
+    }
+  ]
+}

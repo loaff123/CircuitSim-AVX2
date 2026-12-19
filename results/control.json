@@ -1,0 +1,71 @@
+{
+  "sha256": "997f74de4fde9fee98aa393c68766a2e78140b6cfb0288d586b68d7a577a6e2f",
+  "flags": [
+    "-O2",
+    "-std=c++20",
+    "-march=native",
+    "-fopenmp"
+  ],
+  "threads": 12,
+  "units": "ms",
+  "rows": [
+    {
+      "id": 1,
+      "order": [
+        "control",
+        "candidate",
+        "candidate",
+        "control"
+      ],
+      "candidate": [
+        2361.739,
+        2841.307
+      ],
+      "control": [
+        4037.863,
+        3860.542
+      ],
+      "pass": true,
+      "speedup": 1.5180348203725278
+    },
+    {
+      "id": 4,
+      "order": [
+        "candidate",
+        "control",
+        "control",
+        "candidate"
+      ],
+      "candidate": [
+        2548.005,
+        2847.217
+      ],
+      "control": [
+        3355.45,
+        4021.388
+      ],
+      "pass": true,
+      "speedup": 1.3672909103647635
+    },
+    {
+      "id": 7,
+      "order": [
+        "control",
+        "candidate",
+        "candidate",
+        "control"
+      ],
+      "candidate": [
+        3391.467,
+        3826.507
+      ],
+      "control": [
+        4570.251,
+        5324.697
+      ],
+      "pass": true,
+      "speedup": 1.3708760934855126
+    }
+  ],
+  "control_flag": "-DSIM_SPILL_ALL"
+}

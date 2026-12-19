@@ -1,0 +1,125 @@
+{
+  "threads": 12,
+  "formal": false,
+  "flags": [
+    "-O2",
+    "-std=c++20",
+    "-march=native",
+    "-fopenmp"
+  ],
+  "baseline_sha256": "82715b04f732e8fdc2c4a37631c7f3ff924e5ecba4fe12966a867e424381a0af",
+  "baseline_only": false,
+  "full": false,
+  "rows": [
+    {
+      "id": 1,
+      "reference": [
+        4969.556
+      ],
+      "candidate": [
+        2428.001
+      ],
+      "speedup": 2.046768514510496,
+      "local_points": 27.7,
+      "pass": true
+    },
+    {
+      "id": 2,
+      "reference": [
+        3910.043
+      ],
+      "candidate": [
+        865.982
+      ],
+      "speedup": 4.515155049412113,
+      "local_points": 51.5,
+      "pass": true
+    },
+    {
+      "id": 3,
+      "reference": [
+        3943.47
+      ],
+      "candidate": [
+        2795.26
+      ],
+      "speedup": 1.4107703755643481,
+      "local_points": 19.4,
+      "pass": true
+    },
+    {
+      "id": 4,
+      "reference": [
+        4195.107
+      ],
+      "candidate": [
+        2324.379
+      ],
+      "speedup": 1.8048291608210194,
+      "local_points": 24.8,
+      "pass": true
+    },
+    {
+      "id": 5,
+      "reference": [
+        4363.125
+      ],
+      "candidate": [
+        3232.213
+      ],
+      "speedup": 1.3498878322684797,
+      "local_points": 18.5,
+      "pass": true
+    },
+    {
+      "id": 6,
+      "reference": [
+        4095.254
+      ],
+      "candidate": [
+        2495.227
+      ],
+      "speedup": 1.6412350459497274,
+      "local_points": 22.7,
+      "pass": true
+    },
+    {
+      "id": 7,
+      "reference": [
+        4150.851
+      ],
+      "candidate": [
+        2919.052
+      ],
+      "speedup": 1.421985973528392,
+      "local_points": 25.2,
+      "pass": true
+    },
+    {
+      "id": 8,
+      "reference": [
+        4289.508
+      ],
+      "candidate": [
+        3149.426
+      ],
+      "speedup": 1.3619967575043832,
+      "local_points": 23.9,
+      "pass": true
+    },
+    {
+      "id": 9,
+      "reference": [
+        3957.419
+      ],
+      "candidate": [
+        2999.547
+      ],
+      "speedup": 1.3193388868385791,
+      "local_points": 23.0,
+      "pass": true
+    }
+  ],
+  "source": "candidate.cpp",
+  "sha256": "997f74de4fde9fee98aa393c68766a2e78140b6cfb0288d586b68d7a577a6e2f"
+}
