@@ -58,9 +58,3 @@ The native path selects circuits with at least 32 gates and 256 stimulus-cycles.
 4. 下载后直接打开 `docs/index.html` 即可离线使用中文演示。在线版默认英文，可切换中文。重新生成图表数据用 `python export_site.py`。
 
 实现按依赖排序，化简常量和重复输入。Windows x64 的 G++ AVX2 路径将每 256 组激励放在同一个向量中，按块生成本次调用使用的指令。小电路或没有可用执行内存时走通用路径。每周期先用旧值计算，采样后再同步写回。编译指令和其他预处理都计入时间。
-
-## Credits and license / 来源与许可
-
-Circuit interface, public inputs, expected outputs and grader from Wendystar0628 / AI-All-Round-Bench, revision `4731f58f5000a560d8c518aa84dc560a389ec08b`, © 2026 Wendystar. [Original MIT notice](原题许可.txt) · [Project MIT license](LICENSE).
-
-电路接口、公开输入、标准输出和评分器来自上述固定版本，保留原作者 MIT 许可。本仓库另提供实现、独立测试、实测数据和演示。
